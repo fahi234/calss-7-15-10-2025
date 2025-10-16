@@ -1,0 +1,29 @@
+.c2 a{
+     width: 50%;
+     height: 40px;
+    background-color: rgb(31, 31, 196);
+    display: flex;
+}
+.c2{
+  /* background-color: rgb(218, 218, 219); */
+  width: 80%;
+  height: 20px;
+  /* background-color: blue; */
+
+}
+.c3.u1.{
+          display: flex;
+  justify-content: space-between;
+  padding-right: 20px;
+  padding-top: 15px;
+  text-align: center;
+  align-items: center;
+}
+.c3 ul li{
+
+
+    text-decoration:none ;
+             display: inline-block;
+             font-size: 20px;
+             color: black;
+}
